@@ -4,7 +4,7 @@ SHA-256 lists of the analysis plans, analysis code and fitted parameters behind 
 
 | List | Date (2026, UTC+3) | Covers | SHA-256 of the list |
 |---|---|---|---|
-| `LISTE.sha256` | 20 Nov, 00:50 | analysis plan, model code and fitted parameters, first dataset | `f45ef88571318e7d56eb2178f77cbd000b9bf15eb58ab4194b543b06b7c06e17` |
+| `LISTE.sha256` | 20 Nov, 07:18 | analysis plan, model code and fitted parameters, first dataset | `f45ef88571318e7d56eb2178f77cbd000b9bf15eb58ab4194b543b06b7c06e17` |
 | `SINAMA_ONCESI_KAYIT.sha256` | 20 Nov, 07:52 | evaluation instructions and scripts, first dataset | `4ef3b8fbb6b8c0b659b9f6883df6078e5234f591a8bb51c9c99d84ab7a089d13` |
 | `SINAMA_ONCESI_KAYIT_EK.sha256` | 20 Nov, 07:54 | corrected preparation script, first dataset | `54c65bbc671e86a1604167e08f193ef01ecf2265472d28a56d401130fe534aa1` |
 | `ikinci-calisma/LISTE.sha256` | 22 Nov, 09:59 | analysis plan, second dataset | `21ae94adeda6edbe230a1c2182c6b76b5e49a52d856f88e6da1f452c06b52811` |
